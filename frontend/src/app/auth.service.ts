@@ -6,7 +6,7 @@ import { HttpClient } from '@angular/common/http';
 })
 export class AuthService {
 
-  private apiUrl = 'https://interior-design-backend-fpjo.onrender.com/api/users';
+  private apiUrl = 'http://localhost:5000/api/users';
 
   constructor(private http: HttpClient) { }
 

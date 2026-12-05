@@ -19,3 +19,4 @@ import { AiAssistantComponent } from '../../guest/ai-assistant/ai-assistant.comp
 export class GuestlayoutComponent {
 
 }
+
