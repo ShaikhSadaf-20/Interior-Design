@@ -13,9 +13,9 @@ export class ManageuserComponent implements OnInit {
 
   users: any[] = [];
 
-  private apiUrl = 'http://localhost:5000/api/admin/users';
+  private apiUrl = 'https://interior-design-backend-fpjo.onrender.com/api/admin/users';
 
-  constructor(private http: HttpClient) {}
+  constructor(private http: HttpClient) { }
 
   ngOnInit(): void {
     this.loadUsers();

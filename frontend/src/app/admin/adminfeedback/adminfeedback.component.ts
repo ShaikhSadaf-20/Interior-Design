@@ -13,7 +13,7 @@ export class AdminFeedbackComponent implements OnInit {
 
   feedbacks: any[] = [];
 
-  private apiUrl = 'http://localhost:5000/api/feedback';
+  private apiUrl = 'https://interior-design-backend-fpjo.onrender.com/api/feedback';
 
   constructor(private http: HttpClient) { }
 

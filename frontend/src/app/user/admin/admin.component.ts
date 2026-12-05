@@ -19,7 +19,7 @@ export class AdminComponent {
   constructor(
     private router: Router,
     private http: HttpClient
-  ) {}
+  ) { }
 
   onSubmit(form: NgForm): void {
 
@@ -28,7 +28,7 @@ export class AdminComponent {
     }
 
     this.http.post<any>(
-      'http://localhost:5000/api/users/login',
+      'https://interior-design-backend-fpjo.onrender.com/api/users/login',
       {
         email: this.email.trim().toLowerCase(),
         password: this.password

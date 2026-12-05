@@ -11,7 +11,7 @@ import { HttpClient, HttpClientModule } from '@angular/common/http';
   styleUrls: ['./feedback.component.css']
 })
 export class FeedbackComponent {
-  apiUrl = 'http://localhost:5000/api/feedback';
+  apiUrl = 'https://interior-design-backend-fpjo.onrender.com/api/feedback';
 
   feedback = {
     name: '',
@@ -22,7 +22,7 @@ export class FeedbackComponent {
     submittedBy: ''
   };
 
-  constructor(private http: HttpClient) {}
+  constructor(private http: HttpClient) { }
 
   setRating(stars: number) {
     this.feedback.rating = stars;

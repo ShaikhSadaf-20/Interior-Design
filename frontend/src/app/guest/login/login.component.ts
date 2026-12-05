@@ -21,12 +21,12 @@ export class LoginComponent {
   showPassword: boolean = false;
   isRegister: boolean = false;
 
-  private apiUrl = 'http://localhost:5000/api/users';
+  private apiUrl = 'https://interior-design-backend-fpjo.onrender.com/api/users';
 
   constructor(
     private router: Router,
     private http: HttpClient
-  ) {}
+  ) { }
 
   togglePassword() {
     this.showPassword = !this.showPassword;

@@ -1,0 +1,6 @@
+ password:-Mln7QYdp8UtIx8tw
+ user name:-shaikhsadaf2620_db_user
+mongodb+srv://shaikhsadaf2620_db_user
+:Mln7QYdp8UtIx8tw
+@cluster0.yxrgjin.mongodb.net/
+interior password - https://github.com/ShaikhSadaf-20/Interior-Design-Frontend.git

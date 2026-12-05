@@ -15,7 +15,7 @@ export class DashboardComponent implements OnInit, OnDestroy {
   constructor(
     private router: Router,
     private http: HttpClient
-  ) {}
+  ) { }
 
   // Dashboard Statistics
   totalUsers = 0;
@@ -48,7 +48,7 @@ export class DashboardComponent implements OnInit, OnDestroy {
     }
   ];
 
-  private apiUrl = 'http://localhost:5000/api/admin/dashboard-stats';
+  private apiUrl = 'https://interior-design-backend-fpjo.onrender.com/api/admin/dashboard-stats';
 
   private refreshTimer: ReturnType<typeof setInterval> | undefined;
 
