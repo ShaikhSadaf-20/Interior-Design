@@ -1,0 +1,98 @@
+
+/* NAVBAR */
+.custom-navbar {
+  background-color: #800020;
+  padding: 15px 0;
+  border-bottom: 3px solid #F8F1E7;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* WEBSITE LOGO */
+.custom-navbar .navbar-brand {
+  font-size: 25px;
+  color: #F8F1E7;
+  letter-spacing: 0.5px;
+  transition: 0.3s ease;
+}
+
+.custom-navbar .navbar-brand span {
+  color: #F8F1E7;
+}
+
+.custom-navbar .navbar-brand:hover {
+  color: #E8D8C3;
+}
+
+/* NAVBAR LINKS */
+.custom-navbar .nav-link {
+  color: #F8F1E7;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px 12px;
+  margin: 0 2px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.custom-navbar .nav-link:hover {
+  color: #800020;
+  background-color: #F8F1E7;
+}
+
+/* ACTIVE LINK */
+.custom-navbar .nav-link.active {
+  color: #F8F1E7;
+  font-weight: 700;
+  border-bottom: 2px solid #F8F1E7;
+}
+
+/* LOGOUT BUTTON */
+.custom-navbar .btn-danger {
+  background-color: #F8F1E7;
+  color: #800020;
+  border: 2px solid #F8F1E7;
+  border-radius: 6px;
+  padding: 9px 18px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.custom-navbar .btn-danger:hover {
+  background-color: transparent;
+  color: #F8F1E7;
+  border-color: #F8F1E7;
+  transform: translateY(-2px);
+}
+
+/* MOBILE TOGGLE */
+.custom-navbar .navbar-toggler {
+  border: 1px solid #F8F1E7;
+  padding: 6px 10px;
+}
+
+.custom-navbar .navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+.custom-navbar .navbar-toggler:focus {
+  box-shadow: 0 0 5px rgba(248, 241, 231, 0.5);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 991px) {
+
+  .custom-navbar .navbar-nav {
+    padding: 15px 0;
+    align-items: flex-start !important;
+  }
+
+  .custom-navbar .nav-link {
+    padding: 10px 15px;
+    width: 100%;
+  }
+
+  .custom-navbar .btn-danger {
+    margin: 10px 15px;
+  }
+}

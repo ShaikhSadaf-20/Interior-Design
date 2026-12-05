@@ -1,0 +1,67 @@
+<div class="page">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <ul>
+
+      <li>
+        <a routerLink="/admin/dashboard">Dashboard</a>
+      </li>
+
+      <li>
+        <a routerLink="/admin/manageinteriordesing">
+          Manage Interior Design
+        </a>
+      </li>
+
+      <li>
+        <a routerLink="/admin/manageuser">Manage User</a>
+      </li>
+
+      <li>
+        <a routerLink="/admin/adminfeedback">Feedback</a>
+      </li>
+
+      <li>
+        <a routerLink="/admin/adminprofile">Admin Profile</a>
+      </li>
+
+      <li>
+        <a routerLink="/admin/logout">LogOut</a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main-content">
+
+    <div class="welcome">
+      Welcome To Admin Dashboard
+    </div>
+
+    <div class="content-area">
+      <router-outlet></router-outlet>
+    </div>
+
+    <!-- Admin Footer -->
+    <footer class="admin-footer">
+
+      <h4>🏡 Interior Design</h4>
+
+      <p>
+        Creating Beautiful Spaces, Inspiring Better Living.
+      </p>
+
+      <p>
+        Every Corner Has a Story. Let Us Design Yours.
+      </p>
+
+      <p class="copyright">
+        © 2026 Interior Design. All Rights Reserved. ❤️
+      </p>
+
+    </footer>
+
+  </div>
+
+</div>

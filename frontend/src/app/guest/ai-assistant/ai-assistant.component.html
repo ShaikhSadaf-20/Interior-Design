@@ -1,0 +1,77 @@
+
+<!-- Floating Daisy Button -->
+<button class="daisy-button" (click)="toggleChat()" title="Chat with Daisy">
+  🌸
+  <span class="online-dot"></span>
+</button>
+
+<!-- Chat Window -->
+<div class="daisy-chat" *ngIf="isOpen">
+
+  <!-- Chat Header -->
+  <div class="chat-header">
+    <div class="daisy-profile">
+      <div class="daisy-avatar">🌸</div>
+      <div>
+        <h5>Daisy</h5>
+        <small>✨ Your Interior Design Buddy</small>
+      </div>
+    </div>
+
+    <button class="close-button" (click)="toggleChat()">✕</button>
+  </div>
+
+  <!-- Chat Messages -->
+  <div class="chat-messages">
+
+    <div *ngFor="let message of messages"
+         class="message"
+         [ngClass]="message.sender">
+
+      <div class="message-avatar" *ngIf="message.sender === 'bot'">
+        🌸
+      </div>
+
+      <div class="message-content">
+        {{ message.text }}
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Suggestions -->
+  <div class="suggestions" *ngIf="messages.length === 1">
+    <button (click)="askSuggestion('Suggest bedroom colour combinations')">
+      🎨 Bedroom colours
+    </button>
+
+    <button (click)="askSuggestion('Give me small living room decoration ideas')">
+      🏡 Living room
+    </button>
+
+    <button (click)="askSuggestion('Suggest modern kitchen designs')">
+      🍳 Kitchen ideas
+    </button>
+  </div>
+
+  <!-- Chat Input -->
+  <div class="chat-input">
+    <input
+      type="text"
+      [(ngModel)]="userMessage"
+      (keyup.enter)="sendMessage()"
+      placeholder="Ask Daisy about interiors..."
+    >
+
+    <button (click)="sendMessage()" [disabled]="!userMessage.trim()">
+      ➤
+    </button>
+  </div>
+
+  <div class="chat-footer">
+    Made with 💗 for beautiful homes
+  </div>
+
+</div>
+

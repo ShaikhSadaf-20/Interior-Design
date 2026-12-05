@@ -1,0 +1,177 @@
+
+<div class="profile-page">
+
+  <div class="profile-container">
+
+    <!-- Page Heading -->
+    <div class="page-heading">
+      <h1>My Profile</h1>
+      <p>Welcome! Manage your personal information here.</p>
+    </div>
+
+    <!-- Profile Card -->
+    <div class="profile-card">
+
+      <!-- Profile Header -->
+      <div class="profile-header">
+
+        <div class="profile-avatar">
+          {{ getProfileIcon() }}
+        </div>
+
+        <div class="profile-heading">
+          <h2>{{ profile.fullName || 'Your Name' }}</h2>
+          <p>{{ profile.email || 'Your Email Address' }}</p>
+
+          <span class="profile-badge">
+            Interior Design Member
+          </span>
+        </div>
+
+      </div>
+
+      <hr>
+
+      <!-- Personal Details -->
+      <div class="section-heading">
+        <h3>Personal Information</h3>
+        <p>Your personal details and contact information.</p>
+      </div>
+
+      <form #profileForm="ngForm"
+            (ngSubmit)="saveProfile(profileForm)">
+
+        <div class="profile-grid">
+
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              [(ngModel)]="profile.fullName"
+              placeholder="Enter your full name"
+              required
+              [readonly]="!isEditing">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              [(ngModel)]="profile.email"
+              placeholder="Enter your email"
+              required
+              email
+              [readonly]="!isEditing">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              [(ngModel)]="profile.phone"
+              placeholder="Enter your phone number"
+              [readonly]="!isEditing">
+          </div>
+
+          <div class="form-group">
+            <label for="gender">Gender</label>
+            <select
+              id="gender"
+              name="gender"
+              [(ngModel)]="profile.gender"
+              [disabled]="!isEditing">
+
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="dob">Date of Birth</label>
+            <input
+              type="date"
+              id="dob"
+              name="dob"
+              [(ngModel)]="profile.dob"
+              [readonly]="!isEditing">
+          </div>
+
+          <div class="form-group">
+            <label for="city">City</label>
+            <input
+              type="text"
+              id="city"
+              name="city"
+              [(ngModel)]="profile.city"
+              placeholder="Enter your city"
+              [readonly]="!isEditing">
+          </div>
+
+          <div class="form-group full-width">
+            <label for="address">Full Address</label>
+            <textarea
+              id="address"
+              name="address"
+              [(ngModel)]="profile.address"
+              placeholder="Enter your complete address"
+              rows="3"
+              [readonly]="!isEditing">
+            </textarea>
+          </div>
+
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="profile-actions">
+
+          <button
+            type="button"
+            class="edit-btn"
+            *ngIf="!isEditing"
+            (click)="editProfile()">
+            ✎ Edit Profile
+          </button>
+
+          <button
+            type="submit"
+            class="save-btn"
+            *ngIf="isEditing"
+            [disabled]="profileForm.invalid">
+            ✓ Save Changes
+          </button>
+
+          <button
+            type="button"
+            class="cancel-btn"
+            *ngIf="isEditing"
+            (click)="cancelEdit()">
+            Cancel
+          </button>
+
+        </div>
+
+        <p class="success-message" *ngIf="showSuccess">
+          ✓ {{ successMessage }}
+        </p>
+
+      </form>
+
+    </div>
+
+    <!-- Bottom Message -->
+    <div class="profile-footer">
+      <h3>Beautiful Spaces. Beautiful Memories. ❤️</h3>
+      <p>Your home, your style, your story.</p>
+    </div>
+
+  </div>
+
+</div>

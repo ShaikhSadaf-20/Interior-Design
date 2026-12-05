@@ -1,0 +1,97 @@
+<div class="home-banner">
+    <img src="/img1.jpg" width="100%" height="350px"
+         style="object-fit: cover; border-radius: 12px;">
+</div>
+
+<div class="search-page">
+
+  
+  <!-- SEARCH AND FILTER -->
+  <section class="search-section">
+
+    <div class="search-heading">
+      <h2>Search Designs</h2>
+      <p>Explore all our interior design collections</p>
+    </div>
+
+    <div class="search-controls">
+
+      <input
+        type="text"
+        [(ngModel)]="searchText"
+        placeholder="Search Bedroom, POP, PVC, Kitchen..."
+      >
+
+      <select [(ngModel)]="selectedCategory">
+        <option value="All">All Categories</option>
+        <option *ngFor="let design of designs" [value]="design.name">
+          {{ design.name }}
+        </option>
+      </select>
+
+      <button class="clear-btn" (click)="clearSearch()">
+        Clear
+      </button>
+
+    </div>
+
+    <!-- SELECTED DESIGN GALLERY -->
+    <div *ngIf="selectedDesign" class="selected-gallery">
+
+      <button class="back-btn" (click)="closeGallery()">
+        ← Back to All Designs
+      </button>
+
+      <div class="gallery-heading">
+        <h2>{{ selectedDesign.name }}</h2>
+        <p>{{ selectedDesign.description }}</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card" *ngFor="let photo of selectedDesign.images">
+          <img [src]="photo" [alt]="selectedDesign.name">
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ALL SEARCH RESULTS -->
+    <div *ngIf="!selectedDesign">
+
+      <div class="result-count">
+        Showing {{ filteredDesigns.length }} design categories
+      </div>
+
+      <div class="design-grid" *ngIf="filteredDesigns.length > 0">
+
+        <div class="design-card" *ngFor="let design of filteredDesigns">
+
+          <div class="design-image">
+            <img [src]="design.image" [alt]="design.name">
+          </div>
+
+          <div class="design-info">
+            <h3>{{ design.name }}</h3>
+            <p>{{ design.description }}</p>
+
+            <button (click)="openGallery(design)">
+              View Designs →
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="no-results" *ngIf="filteredDesigns.length === 0">
+        <h3>No Designs Found!</h3>
+        <p>Try searching with another design name.</p>
+        <button (click)="clearSearch()">Show All Designs</button>
+      </div>
+
+    </div>
+
+  </section>
+
+</div>
+

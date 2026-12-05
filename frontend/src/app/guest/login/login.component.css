@@ -1,0 +1,171 @@
+/* MAIN LOGIN PAGE */
+.login-page {
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 15px;
+    background: linear-gradient(135deg, #e8f0e9, #f8f5ef);
+}
+
+/* LOGIN WRAPPER */
+.login-wrapper {
+    display: flex;
+    width: 900px;
+    max-width: 100%;
+    min-height: 520px;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* LEFT IMAGE */
+.login-image {
+    width: 50%;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)),
+        url('/login.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    color: white;
+}
+
+.image-content h1 {
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.image-content p {
+    font-size: 17px;
+    margin-top: 15px;
+}
+
+/* RIGHT LOGIN FORM */
+.login-form {
+    width: 50%;
+    padding: 45px 40px;
+}
+
+.login-form h2 {
+    font-weight: bold;
+    color: #245c40;
+}
+
+.login-form .form-label {
+    font-weight: 600;
+    color: #444;
+}
+
+.login-form .form-control {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.login-form .form-control:focus {
+    border-color: #198754;
+    box-shadow: 0 0 6px rgba(25, 135, 84, 0.25);
+}
+
+/* PASSWORD BOX */
+.password-box {
+    position: relative;
+}
+
+.password-box input {
+    padding-right: 65px;
+}
+
+.password-box span {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #198754;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* REMEMBER AND FORGOT PASSWORD */
+.remember-text {
+    margin-left: 5px;
+    font-size: 14px;
+    color: #555;
+}
+
+.forgot-link {
+    color: #198754;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    background: #198754;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.login-btn:hover:not(:disabled) {
+    background: #145c39;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.login-btn:disabled {
+    background: #8aaf99;
+    color: white;
+}
+
+/* REGISTER LINK */
+.register-link {
+    color: #198754;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.register-link:hover,
+.forgot-link:hover {
+    text-decoration: underline;
+}
+
+/* BOTTOM TEXT */
+.bottom-text {
+    margin-top: 25px;
+    color: #777;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 650px) {
+
+    .login-wrapper {
+        flex-direction: column;
+    }
+
+    .login-image {
+        width: 100%;
+        min-height: 200px;
+    }
+
+    .image-content h1 {
+        font-size: 28px;
+    }
+
+    .login-form {
+        width: 100%;
+        padding: 30px 22px;
+    }
+}

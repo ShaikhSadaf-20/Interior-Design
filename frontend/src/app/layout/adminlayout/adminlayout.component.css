@@ -1,0 +1,141 @@
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+    display: flex;
+    min-height: 100vh;
+    background-color: #fffaf5;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 230px;
+    min-height: 100vh;
+    background-color: #8b5e3c;
+    color: #ffffff;
+    flex-shrink: 0;
+    box-shadow: 3px 0 12px rgba(90, 70, 53, 0.10);
+}
+
+.sidebar ul {
+    list-style-type: none;
+    padding: 20px 12px;
+}
+
+.sidebar ul li {
+    padding: 8px;
+    margin-bottom: 7px;
+}
+
+.sidebar ul li a {
+    color: #fffaf5;
+    display: block;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.sidebar ul li a:hover {
+    background-color: #fffaf5;
+    color: #8b5e3c;
+    transform: translateX(4px);
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.welcome {
+    background-color: #8b5e3c;
+    color: #ffffff;
+    padding: 22px;
+    font-size: 24px;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(90, 70, 53, 0.10);
+}
+
+.content-area {
+    flex: 1;
+    padding: 20px;
+    background-color: #fffaf5;
+}
+
+/* Admin Footer */
+.admin-footer {
+    background-color: #8b5e3c;
+    color: #fffaf5;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 25px;
+}
+
+.admin-footer h4 {
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.admin-footer p {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #f5e9df;
+}
+
+.admin-footer .copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 12px;
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 180px;
+    }
+
+    .sidebar ul li a {
+        font-size: 13px;
+        padding: 10px;
+    }
+
+    .welcome {
+        font-size: 19px;
+    }
+
+    .content-area {
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sidebar {
+        width: 145px;
+    }
+
+    .sidebar ul {
+        padding: 12px 5px;
+    }
+
+    .sidebar ul li {
+        padding: 5px;
+    }
+
+    .sidebar ul li a {
+        font-size: 12px;
+        padding: 9px 6px;
+    }
+}

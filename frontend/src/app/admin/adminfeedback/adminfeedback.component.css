@@ -1,0 +1,23 @@
+.container {
+  padding: 20px;
+}
+
+h2 {
+  color: #315b46;
+  font-weight: bold;
+}
+
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+}
+
+.card-body {
+  padding: 22px;
+}
+
+.stars {
+  color: #f5a623;
+  font-size: 20px;
+}

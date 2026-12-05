@@ -1,0 +1,93 @@
+<div class="home-banner">
+    <img src="/img1.jpg" width="100%" height="350px"
+         style="object-fit: cover; border-radius: 12px;">
+</div>
+
+
+
+<!-- INTRODUCTION -->
+
+<div class="container text-center introduction">
+  <h2>Explore Beautiful Interior Styles</h2>
+  <p>
+    From modern elegance to traditional beauty,
+    discover different ways to transform your home.
+  </p>
+</div>
+
+<!-- STYLE CARDS -->
+
+<div class="container">
+  <div class="row g-4">
+
+    <div class="col-md-4 col-sm-6" *ngFor="let style of styles">
+
+      <div class="style-card">
+
+        <img [src]="style.image"
+             [alt]="style.name"
+             class="style-image">
+
+        <div class="style-details">
+
+          <h4>{{ style.name }}</h4>
+
+          <p>{{ style.description }}</p>
+
+          <h6>Highlights:</h6>
+
+          <ul>
+            <li *ngFor="let feature of style.features">
+              {{ feature }}
+            </li>
+          </ul>
+
+          <button class="style-button"
+                  (click)="showDetails(style.name)">
+            Explore Style
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- SELECTED STYLE DETAILS -->
+
+<div class="container selected-section text-center"
+     *ngIf="selectedStyle">
+
+  <h2>{{ selectedStyle }} Selected! ✨</h2>
+
+  <p>
+    Great choice! Explore this style and discover how
+    it can make your dream home more beautiful.
+  </p>
+
+  <button class="close-button" (click)="closeDetails()">
+    Close
+  </button>
+
+</div>
+
+<!-- BOTTOM SECTION -->
+
+<div class="style-bottom text-center">
+
+  <h2>Find the Style That Feels Like Home ❤️</h2>
+
+  <p>
+    Your home should tell your story.
+    Choose a design that makes every corner special.
+  </p>
+
+  <a routerLink="/explore" class="explore-button">
+    Explore Room Designs
+  </a>
+
+</div>
+

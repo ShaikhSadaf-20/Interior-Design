@@ -1,0 +1,93 @@
+/* Main Navbar */
+.custom-navbar {
+  background: #642D3D !important;
+  padding: 15px 25px;
+  border-bottom: 3px solid #D8B88C;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Website Brand */
+.custom-navbar .navbar-brand {
+  color: #FFF4E8 !important;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* Navbar Links */
+.custom-navbar .nav-link {
+  color: #FFF4E8 !important;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 10px;
+  padding: 10px 12px !important;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+/* Underline Hover Effect */
+.custom-navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  bottom: 3px;
+  left: 12px;
+  width: 0;
+  height: 2px;
+  background: #E5C18C;
+  transition: width 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover::after,
+.custom-navbar .nav-link.active::after {
+  width: calc(100% - 24px);
+}
+
+/* Link Hover */
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+  color: #E5C18C !important;
+}
+
+/* Login Button */
+.custom-navbar .login-btn {
+  background: #F5E9D8;
+  color: #642D3D !important;
+  padding: 10px 26px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.custom-navbar .login-btn:hover {
+  background: #E5C18C;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Mobile Toggle */
+.custom-navbar .navbar-toggler {
+  border: 1px solid #F5E9D8;
+}
+
+.custom-navbar .navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* Mobile Responsive */
+@media (max-width: 991px) {
+  .custom-navbar .navbar-nav {
+    padding-top: 15px;
+  }
+
+  .custom-navbar .nav-link {
+    margin: 4px 0;
+  }
+
+  .custom-navbar .login-btn {
+    display: inline-block;
+    margin-top: 10px;
+  }
+}

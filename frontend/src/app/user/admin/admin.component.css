@@ -1,0 +1,133 @@
+/* Main page */
+
+.admin-page {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 15px;
+  background-color: #f8f1e7;
+}
+
+/* Login card */
+
+.admin-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 35px;
+  background-color: #fffaf2;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(75, 25, 40, 0.15);
+  border-top: 5px solid #800020;
+  text-align: center;
+}
+
+/* Icon */
+
+.admin-icon {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+/* Heading */
+
+.admin-card h2 {
+  color: #800020;
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+/* Form */
+
+.form-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #4a2633;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d8c4c9;
+  border-radius: 7px;
+  outline: none;
+  font-size: 15px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  border-color: #800020;
+  box-shadow: 0 0 5px rgba(128, 0, 32, 0.2);
+}
+
+/* Validation message */
+
+.error {
+  display: block;
+  color: #c62828;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+/* Submit button */
+
+.submit-btn {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  background-color: #800020;
+  color: #fffaf2;
+  border: none;
+  border-radius: 7px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background-color: #5e0018;
+  transform: translateY(-2px);
+}
+
+.submit-btn:disabled {
+  background-color: #b99ba4;
+  cursor: not-allowed;
+}
+
+/* Footer */
+
+.footer-text {
+  margin-top: 25px;
+  margin-bottom: 0;
+  color: #888;
+  font-size: 12px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 480px) {
+
+  .admin-card {
+    padding: 30px 20px;
+  }
+
+  .admin-card h2 {
+    font-size: 25px;
+  }
+
+}

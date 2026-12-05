@@ -1,0 +1,49 @@
+.logout-container {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fffaf5;
+}
+
+.logout-card {
+  background-color: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(90, 70, 53, 0.12);
+}
+
+.logout-card h2 {
+  color: #8b5e3c;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+.logout-card h3 {
+  color: #5a4635;
+}
+
+.logout-card p {
+  color: #777;
+  margin: 15px 0;
+}
+
+.logout-card button {
+  background-color: #8b5e3c;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 7px;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.logout-card button:hover {
+  background-color: #5a4635;
+}
+
+.logout-card .cancel-btn {
+  background-color: #e8ddd3;
+  color: #5a4635;
+}

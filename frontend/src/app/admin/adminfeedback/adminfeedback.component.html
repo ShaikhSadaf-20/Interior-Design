@@ -1,0 +1,30 @@
+<div class="container mt-4">
+  <h2 class="mb-4">Customer Feedback</h2>
+
+  <div *ngIf="feedbacks.length === 0">
+    No feedback available yet.
+  </div>
+
+  <div class="card mb-3" *ngFor="let item of feedbacks">
+    <div class="card-body">
+
+      <h5>{{ item.name }}</h5>
+
+      <p><strong>Email:</strong> {{ item.email }}</p>
+
+      <p><strong>Room Type:</strong> {{ item.room }}</p>
+
+      <p>
+        <strong>Rating:</strong>
+        <span class="stars">{{ getStars(item.rating) }}</span>
+      </p>
+
+      <p><strong>Feedback:</strong> {{ item.message }}</p>
+
+      <small class="text-muted">
+        Submitted: {{ item.createdAt | date:'medium' }}
+      </small>
+
+    </div>
+  </div>
+</div>

@@ -1,0 +1,187 @@
+
+<div class="manage-design-container">
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div>
+      <h2>Manage Interior Designs</h2>
+      <p>Manage and organize your interior design collections.</p>
+    </div>
+
+    <button class="add-btn" (click)="openAddForm()">
+      + Add New Design
+    </button>
+  </div>
+
+  <!-- Add/Edit Design Form -->
+  <div class="design-form" *ngIf="showForm">
+
+    <h3>{{ isEditing ? 'Update Interior Design' : 'Add New Interior Design' }}</h3>
+
+    <form (ngSubmit)="saveDesign()">
+
+      <div class="row g-3">
+
+        <div class="col-md-6">
+          <label>Design Name</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="newDesign.name"
+            name="name"
+            placeholder="Enter design name"
+            required>
+        </div>
+
+        <div class="col-md-6">
+          <label>Category</label>
+          <select
+            class="form-control"
+            [(ngModel)]="newDesign.category"
+            name="category"
+            required>
+
+            <option value="">Select Category</option>
+            <option>Living Room</option>
+            <option>Bedroom</option>
+            <option>Dining Room</option>
+            <option>Washroom</option>
+            <option>Kitchen</option>
+            <option>Prayer Room</option>
+            <option>Study Room</option>
+            <option>Gym Room</option>
+
+          </select>
+        </div>
+
+        <div class="col-md-6">
+          <label>Design Image URL</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="newDesign.image"
+            name="image"
+            placeholder="Example: /img1.jpg">
+        </div>
+
+        <div class="col-md-6">
+          <label>Description</label>
+          <input
+            type="text"
+            class="form-control"
+            [(ngModel)]="newDesign.description"
+            name="description"
+            placeholder="Enter design description">
+        </div>
+
+      </div>
+
+      <div class="form-buttons">
+
+        <button type="submit" class="save-btn">
+          {{ isEditing ? 'Update Design' : 'Save Design' }}
+        </button>
+
+        <button
+          type="button"
+          class="cancel-btn"
+          (click)="closeForm()">
+          Cancel
+        </button>
+
+      </div>
+
+    </form>
+
+  </div>
+
+  <!-- Search -->
+  <div class="search-box">
+    <input
+      type="text"
+      class="form-control"
+      [(ngModel)]="searchText"
+      placeholder="Search by design name or category...">
+  </div>
+
+  <!-- Design Table -->
+  <div class="design-table-section">
+
+    <h3>Interior Design List</h3>
+
+    <div class="table-responsive">
+
+      <table class="table design-table">
+
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Image</th>
+            <th>Design Name</th>
+            <th>Category</th>
+            <th>Description</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr *ngFor="let design of filteredDesigns; let i = index">
+
+            <td>{{ i + 1 }}</td>
+
+            <td>
+              <img
+                [src]="design.image || '/img1.jpg'"
+                alt="Design Image"
+                class="design-image">
+            </td>
+
+            <td>{{ design.name }}</td>
+
+            <td>
+              <span class="category-badge">
+                {{ design.category }}
+              </span>
+            </td>
+
+            <td>{{ design.description }}</td>
+
+            <td class="action-buttons">
+
+              <button
+                class="edit-btn"
+                (click)="editDesign(design)">
+                Edit
+              </button>
+
+              <button
+                class="delete-btn"
+                (click)="deleteDesign(design.id)">
+                Delete
+              </button>
+
+            </td>
+
+          </tr>
+
+          <tr *ngIf="filteredDesigns.length === 0">
+            <td colspan="6" class="text-center no-data">
+              No interior designs found.
+            </td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p class="total-designs">
+      Total Designs: {{ designs.length }}
+    </p>
+
+  </div>
+
+</div>
+

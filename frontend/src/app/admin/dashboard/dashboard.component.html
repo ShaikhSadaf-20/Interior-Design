@@ -1,0 +1,180 @@
+
+<div class="admin-dashboard">
+
+  <!-- Header -->
+  <div class="dashboard-header">
+    <div>
+      <h1>Admin Dashboard</h1>
+      <p>Welcome to your Interior Design Admin Panel!</p>
+    </div>
+
+    <div class="admin-profile">
+      <span class="admin-icon">🧑</span>
+      <div>
+        <h5>Ajaj Shaikh</h5>
+        <small>Admin</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dashboard Cards -->
+  <div class="row g-4 dashboard-cards">
+
+    <div class="col-lg-3 col-md-6">
+      <div class="stat-card">
+        <div class="stat-icon">👥</div>
+        <div>
+          <h3>{{ totalUsers }}</h3>
+          <p>Total Users</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+      <div class="stat-card">
+        <div class="stat-icon">🏡</div>
+        <div>
+          <h3>{{ totalDesigns }}</h3>
+          <p>Total Designs</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+      <div class="stat-card">
+        <div class="stat-icon">📂</div>
+        <div>
+          <h3>{{ totalCategories }}</h3>
+          <p>Total Categories</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+      <div class="stat-card">
+        <div class="stat-icon">📩</div>
+        <div>
+          <h3>{{ totalEnquiries }}</h3>
+          <p>Total Enquiries</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Quick Actions -->
+  <section class="dashboard-section">
+    <h2>Quick Actions</h2>
+
+    <div class="row g-3">
+
+      <div class="col-lg-3 col-md-6">
+        <button class="action-card" (click)="navigateTo('/admin/manage-users')">
+          <span>👥</span>
+          <h5>Manage Users</h5>
+          <p>View and manage registered users</p>
+        </button>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <button class="action-card" (click)="navigateTo('/admin/manage-designs')">
+          <span>🏡</span>
+          <h5>Manage Designs</h5>
+          <p>Add, update and delete designs</p>
+        </button>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <button class="action-card" (click)="navigateTo('/admin/manage-categories')">
+          <span>📂</span>
+          <h5>Manage Categories</h5>
+          <p>Organize interior design categories</p>
+        </button>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <button class="action-card" (click)="navigateTo('/admin/manageuser')">
+          <span>📩</span>
+          <h5>View Enquiries</h5>
+          <p>Check messages from users</p>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Recent Users -->
+  <section class="dashboard-section">
+    <h2>Recent Registered Users</h2>
+
+    <div class="table-responsive">
+      <table class="table dashboard-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>User Name</th>
+            <th>Email</th>
+            <th>Registration Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let user of recentUsers; let i = index">
+            <td>{{ i + 1 }}</td>
+            <td>{{ user.name }}</td>
+            <td>{{ user.email }}</td>
+            <td>{{ user.date }}</td>
+            <td><span class="status-badge">{{ user.status }}</span></td>
+          </tr>
+
+          <tr *ngIf="recentUsers.length === 0">
+            <td colspan="5" class="text-center">No users found.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+<!-- Recent Users -->
+<section class="dashboard-section">
+  <h2>Recent Registered Users</h2>
+
+  <div class="table-responsive">
+    <table class="table dashboard-table">
+
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>User Name</th>
+          <th>Email</th>
+          <th>Registration Date</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let user of recentUsers; let i = index">
+          <td>{{ i + 1 }}</td>
+          <td>{{ user.name }}</td>
+          <td>{{ user.email }}</td>
+          <td>{{ user.createdAt | date:'mediumDate' }}</td>
+          <td>
+            <span class="status-badge">Active</span>
+          </td>
+        </tr>
+
+        <tr *ngIf="recentUsers.length === 0">
+          <td colspan="5" class="text-center">
+            No registered users found.
+          </td>
+        </tr>
+
+      </tbody>
+
+    </table>
+  </div>
+</section>
+</div>
+

@@ -1,0 +1,307 @@
+
+.search-page {
+  background: #f8f1e7;
+  min-height: 100vh;
+  padding-bottom: 50px;
+}
+
+/* SEARCH BANNER */
+
+.search-banner {
+  background: linear-gradient(
+    rgba(70, 0, 20, 0.75),
+    rgba(70, 0, 20, 0.75)
+  ),
+  url('/assets/images/interior-banner.jpg') center/cover no-repeat;
+
+  min-height: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #f8f1e7;
+  padding: 35px 20px;
+}
+
+.search-banner h1 {
+  font-size: 38px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.search-banner p {
+  font-size: 17px;
+}
+
+/* SEARCH SECTION */
+
+.search-section {
+  padding: 50px 7%;
+}
+
+.search-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.search-heading h2 {
+  color: #800020;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.search-heading p {
+  color: #66565a;
+}
+
+/* SEARCH CONTROLS */
+
+.search-controls {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 35px;
+  flex-wrap: wrap;
+}
+
+.search-controls input {
+  flex: 1;
+  min-width: 220px;
+  max-width: 500px;
+  padding: 13px 16px;
+  border: 1px solid #c9aeb4;
+  border-radius: 7px;
+  outline: none;
+  background: white;
+  color: #333;
+}
+
+.search-controls input:focus {
+  border-color: #800020;
+  box-shadow: 0 0 5px rgba(128, 0, 32, 0.2);
+}
+
+.search-controls select {
+  min-width: 190px;
+  padding: 13px;
+  border: 1px solid #c9aeb4;
+  border-radius: 7px;
+  background: white;
+  color: #800020;
+  outline: none;
+}
+
+.clear-btn {
+  background: #800020;
+  color: #f8f1e7;
+  border: 2px solid #800020;
+  padding: 11px 25px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.clear-btn:hover {
+  background: #f8f1e7;
+  color: #800020;
+}
+
+/* RESULT COUNT */
+
+.result-count {
+  color: #800020;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* DESIGN CARDS */
+
+.design-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 27px;
+}
+
+.design-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(60, 0, 20, 0.12);
+  transition: 0.3s;
+}
+
+.design-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(60, 0, 20, 0.2);
+}
+
+.design-image {
+  height: 220px;
+  overflow: hidden;
+}
+
+.design-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.design-card:hover .design-image img {
+  transform: scale(1.06);
+}
+
+.design-info {
+  padding: 22px;
+}
+
+.design-info h3 {
+  color: #800020;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+.design-info p {
+  color: #66565a;
+  font-size: 14px;
+  min-height: 42px;
+  line-height: 1.6;
+}
+
+.design-info button {
+  background: #800020;
+  color: #f8f1e7;
+  border: 2px solid #800020;
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.design-info button:hover {
+  background: #f8f1e7;
+  color: #800020;
+}
+
+/* SELECTED DESIGN GALLERY */
+
+.back-btn {
+  background: #800020;
+  color: #f8f1e7;
+  border: 2px solid #800020;
+  padding: 11px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #f8f1e7;
+  color: #800020;
+}
+
+.gallery-heading {
+  text-align: center;
+  margin: 35px 0;
+}
+
+.gallery-heading h2 {
+  color: #800020;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.gallery-heading p {
+  color: #66565a;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.gallery-card {
+  height: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 5px 18px rgba(60, 0, 20, 0.15);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.06);
+}
+
+/* NO RESULTS */
+
+.no-results {
+  text-align: center;
+  padding: 55px 15px;
+  background: white;
+  border-radius: 10px;
+}
+
+.no-results h3 {
+  color: #800020;
+  font-weight: bold;
+}
+
+.no-results p {
+  color: #66565a;
+}
+
+.no-results button {
+  background: #800020;
+  color: #f8f1e7;
+  border: 2px solid #800020;
+  padding: 10px 22px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .design-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .design-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-banner h1 {
+    font-size: 28px;
+  }
+
+  .search-section {
+    padding: 30px 5%;
+  }
+
+  .search-controls {
+    flex-direction: column;
+  }
+
+  .search-controls input,
+  .search-controls select {
+    width: 100%;
+    max-width: none;
+  }
+
+  .gallery-card {
+    height: 240px;
+  }
+}

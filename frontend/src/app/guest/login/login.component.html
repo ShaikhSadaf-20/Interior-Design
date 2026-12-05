@@ -1,0 +1,126 @@
+<div class="login-page">
+  <div class="login-wrapper">
+
+    <div class="login-image">
+      <img src="/login.jpg.png" width="100%" height="500px">
+    </div>
+
+    <!-- RIGHT SIDE FORM -->
+    <div class="login-form">
+
+      <div class="text-center mb-4">
+        <h2>{{ isRegister ? 'Create Account' : 'Welcome Back!' }}</h2>
+        <p class="text-muted">
+          {{ isRegister
+          ? 'Create your account to explore your dream interiors.'
+          : 'Login to explore your dream interiors.' }}
+        </p>
+      </div>
+
+      <!-- LOGIN FORM -->
+      <form *ngIf="!isRegister" (ngSubmit)="login()" #loginForm="ngForm">
+
+        <!-- EMAIL -->
+        <div class="mb-3">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-control" name="email" [(ngModel)]="email" placeholder="Enter your email"
+            required email>
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="mb-3">
+          <label class="form-label">Password</label>
+
+          <div class="password-box">
+            <input [type]="showPassword ? 'text' : 'password'" class="form-control" name="password"
+              [(ngModel)]="password" placeholder="Enter your password" required>
+
+            <span (click)="togglePassword()">
+              {{ showPassword ? 'Hide' : 'Show' }}
+            </span>
+          </div>
+        </div>
+
+        <!-- REMEMBER ME -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <div>
+            <input type="checkbox" id="remember">
+            <label for="remember" class="remember-text">
+              Remember Me
+            </label>
+          </div>
+
+          <a href="#" class="forgot-link">
+            Forgot Password?
+          </a>
+        </div>
+
+        <!-- LOGIN BUTTON -->
+        <button type="submit" class="btn login-btn w-100" [disabled]="loginForm.invalid">
+          Login →
+        </button>
+
+      </form>
+
+      <!-- CREATE ACCOUNT FORM -->
+      <form *ngIf="isRegister" (ngSubmit)="register()" #registerForm="ngForm">
+
+        <!-- NAME -->
+        <div class="mb-3">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" name="name" [(ngModel)]="name" placeholder="Enter your full name"
+            required>
+        </div>
+
+        <!-- EMAIL -->
+        <div class="mb-3">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-control" name="registerEmail" [(ngModel)]="email"
+            placeholder="Enter your email" required email>
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="mb-3">
+          <label class="form-label">Create Password</label>
+
+          <div class="password-box">
+            <input [type]="showPassword ? 'text' : 'password'" class="form-control" name="registerPassword"
+              [(ngModel)]="password" placeholder="Create a password (minimum 8 characters)" required minlength="8">
+
+            <span (click)="togglePassword()">
+              {{ showPassword ? 'Hide' : 'Show' }}
+            </span>
+          </div>
+        </div>
+
+        <!-- CREATE ACCOUNT BUTTON -->
+        <button type="submit" class="btn login-btn w-100" [disabled]="registerForm.invalid">
+          Create Account →
+        </button>
+
+      </form>
+
+      <!-- SWITCH BETWEEN LOGIN AND REGISTER -->
+      <div class="text-center mt-4">
+        <p *ngIf="!isRegister">
+          Don't have an account?
+          <a class="register-link" (click)="showRegister()">
+            Create Account
+          </a>
+        </p>
+
+        <p *ngIf="isRegister">
+          Already have an account?
+          <a class="register-link" (click)="showLogin()">
+            Login
+          </a>
+        </p>
+      </div>
+
+      <div class="text-center bottom-text">
+        <p>Design Your Dreams With Us ❤️</p>
+      </div>
+
+    </div>
+  </div>
+</div>

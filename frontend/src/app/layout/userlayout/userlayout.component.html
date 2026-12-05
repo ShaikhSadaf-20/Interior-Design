@@ -1,0 +1,89 @@
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg custom-navbar shadow-sm">
+  <div class="container-fluid px-4">
+
+    <!-- Website Logo -->
+    <a class="navbar-brand fw-bold" routerLink="/">
+      🏡 <span>Interior Design</span>
+    </a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#userNavbarNav"
+      aria-controls="userNavbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation">
+
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Navigation Links -->
+    <div class="collapse navbar-collapse" id="userNavbarNav">
+
+      <ul class="navbar-nav ms-auto align-items-lg-center">
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/user/">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/user/browsedesign">
+            Browse Design
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/user/search">
+            Search
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/user/admin">
+            Admin
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/user/myprofile">
+            My Profile
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/user/contactus">
+            Contact Us
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/user/feedback">
+            Feedback
+          </a>
+        </li>
+
+        <li class="nav-item ms-lg-3">
+          <button class="btn btn-danger" (click)="logout()">
+            Logout <i class="bi bi-box-arrow-right"></i>
+          </button>
+        </li>
+
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+<!-- PAGE CONTENT -->
+<div class="container-fluid p-0">
+  <router-outlet></router-outlet>
+</div>
+
+<!-- AI ASSISTANT -->
+<app-ai-assistant></app-ai-assistant>
+
+<!-- FOOTER -->
+<app-footer></app-footer>

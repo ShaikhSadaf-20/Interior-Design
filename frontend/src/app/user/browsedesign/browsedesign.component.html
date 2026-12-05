@@ -1,0 +1,71 @@
+<div class="home-banner">
+    <img src="/img1.jpg" width="100%" height="350px"
+         style="object-fit: cover; border-radius: 12px;">
+</div>
+
+
+
+<div class="browse-container">
+
+  <div *ngIf="!selectedDesign">
+
+    
+    <section class="design-section">
+
+      <div class="section-heading">
+        <h2>Browse By Design</h2>
+        <p>Choose your favourite interior design category</p>
+      </div>
+
+      <div class="design-grid">
+
+        <div class="design-card" *ngFor="let design of designs">
+
+          <div class="design-image">
+            <img [src]="design.image" [alt]="design.name">
+          </div>
+
+          <div class="design-info">
+            <span class="design-number">{{ design.number }}</span>
+            <h3>{{ design.name }}</h3>
+            <p>{{ design.description }}</p>
+
+            <button (click)="openDesign(design)">
+              Explore More →
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+
+
+  <!-- SELECTED DESIGN: SHOW MORE IMAGES -->
+  <div *ngIf="selectedDesign" class="details-section">
+
+    <button class="back-button" (click)="goBack()">
+      ← Back to Designs
+    </button>
+
+    <div class="details-heading">
+      <h1>{{ selectedDesign.name }}</h1>
+      <p>{{ selectedDesign.description }}</p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-card"
+           *ngFor="let photo of selectedDesign.images">
+
+        <img [src]="photo" [alt]="selectedDesign.name">
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
