@@ -7,6 +7,7 @@ import { HttpClient } from '@angular/common/http';
 export class AuthService {
 
   private apiUrl = 'https://interior-design-tan-beta.vercel.app/api/users';
+
   constructor(private http: HttpClient) { }
 
   login(email: string, password: string) {
@@ -15,4 +16,12 @@ export class AuthService {
       { email, password }
     );
   }
+
+  register(name: string, email: string, password: string) {
+    return this.http.post<any>(
+      `${this.apiUrl}/register`,
+      { name, email, password }
+    );
+  }
+
 }
