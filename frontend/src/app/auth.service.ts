@@ -6,8 +6,7 @@ import { HttpClient } from '@angular/common/http';
 })
 export class AuthService {
 
-  private apiUrl = 'http://localhost:5000/api/users';
-
+  private apiUrl = 'https://interior-design-tan-beta.vercel.app/api/users';
   constructor(private http: HttpClient) { }
 
   login(email: string, password: string) {
