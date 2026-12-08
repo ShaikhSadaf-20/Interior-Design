@@ -11,7 +11,7 @@ import { HttpClient, HttpClientModule } from '@angular/common/http';
   styleUrls: ['./feedback.component.css']
 })
 export class FeedbackComponent {
-  apiUrl = 'https://interior-design-backend-1-9r9g.onrender.com/api/feedback';
+  apiUrl = 'https://interior-design-backend-fjoj.onrender.com/api/feedback';
 
   stars = [1, 2, 3, 4, 5];
   submitted = false;

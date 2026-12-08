@@ -9,4 +9,7 @@ interior password - https://github.com/ShaikhSadaf-20/Interior-Design-Frontend.g
 https://interior-design-backend-fjoj.onrender.com
  vercel ;- prj_gVzmeJqKgPhLath5pnUtbXzGuL2Y
 new password;-Sadaf12345
-new link;-mongodb+srv://shaikhsadaf2620_db_user:<db_password>@cluster0.yxrgjin.mongodb.net/
+new link;-mongodb+srv://shaikhsadaf2620_db_user:Sadaf12345@cluster0.yxrgjin.mongodb.net/
+ new2-sadaf@1234
+new3-sadaf1234
+new link-mongodb+srv://shaikhsadaf2620_db_user:<db_password>@cluster0.yxrgjin.mongodb.net/
