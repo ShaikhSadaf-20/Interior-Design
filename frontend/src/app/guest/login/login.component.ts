@@ -21,8 +21,7 @@ export class LoginComponent {
   showPassword: boolean = false;
   isRegister: boolean = false;
 
-  private apiUrl = 'https://interior-design-backend-fpjo.onrender.com/api/users';
-
+  private apiUrl = 'https://interior-design-tan-beta.vercel.app/api/users'; 
   constructor(
     private router: Router,
     private http: HttpClient

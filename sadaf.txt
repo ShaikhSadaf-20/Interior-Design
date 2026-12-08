@@ -4,3 +4,9 @@ mongodb+srv://shaikhsadaf2620_db_user
 :Mln7QYdp8UtIx8tw
 @cluster0.yxrgjin.mongodb.net/
 interior password - https://github.com/ShaikhSadaf-20/Interior-Design-Frontend.git
+
+
+https://interior-design-backend-fjoj.onrender.com
+ vercel ;- prj_gVzmeJqKgPhLath5pnUtbXzGuL2Y
+new password;-Sadaf12345
+new link;-mongodb+srv://shaikhsadaf2620_db_user:<db_password>@cluster0.yxrgjin.mongodb.net/
